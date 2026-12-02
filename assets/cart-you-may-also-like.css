@@ -5,3 +5,12 @@ cart-you-may-also-like {
 cart-you-may-also-like[hidden] {
   display: none;
 }
+
+/* Match the centered sections above it on the cart page (FAQ, reviews). */
+.cart-suggestions .related-products__heading {
+  text-align: center;
+}
+
+.cart-suggestions .product-grid {
+  justify-content: center;
+}

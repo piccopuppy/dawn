@@ -464,12 +464,12 @@
       "type": "cart-you-may-also-like",
       "settings": {
         "heading": "You may also like",
-        "heading_size": "h1",
+        "heading_size": "h2",
         "product_list": [
           "i-wish-you-happiness-personalized",
           "dear-daughter-personalized"
         ],
-        "columns_desktop": 2,
+        "columns_desktop": 4,
         "columns_mobile": "2",
         "color_scheme": "scheme-1",
         "image_ratio": "adapt",
