@@ -13,20 +13,31 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "<div align=\"center\">\n<h2>We're sorry but the page no longer exists.</h2>\n<div style=\"font-size:18px;\">\n<p>Choose from these options:</p>\n<p><a href=\"https://www.piccopuppy.com\">Personalize the <em>I Wish You Happiness</em> book</a></p>\n<p><a href=\"https://www.piccopuppy.com/pages/support\">Visit the Support page</a></p>\n</div>\n</div>",
+        "custom_liquid": "<div align=\"center\">\n<h2>Once upon a time, there was a page. Then there wasn't.</h2>\n<h3>We can put your child's name in a book, but we can't find this page.</h3>\n</div>",
         "color_scheme": "",
         "padding_top": 40,
-        "padding_bottom": 52
+        "padding_bottom": 0
       }
     },
     "main": {
       "type": "main-404",
       "disabled": true,
       "settings": {}
+    },
+    "custom_liquid_TLKBFP": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\n  .pp-404-btn {\n    display: inline-block;\n    padding: 12px 48px;\n    background: #ffbf00;\n    color: #000000 !important;\n    font-size: 16px;\n    line-height: 22px;\n    font-weight: 700;\n    letter-spacing: 0.05em;\n    text-align: center;\n    text-decoration: none !important;\n    border-radius: 999px;\n    transition: background 0.15s ease, transform 0.15s ease;\n  }\n  .pp-404-btn:hover {\n    background: #EDB52A;\n    transform: translateY(-1px);\n  }\n  .pp-404-btn:focus-visible {\n    outline: 3px solid #000000;\n    outline-offset: 3px;\n  }\n</style>\n<div style=\"text-align:center; margin-top:24px;\">\n  <a href=\"/\" class=\"pp-404-btn\">Choose your book</a>\n</div>",
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
     "custom_liquid_i6Bjhg",
-    "main"
+    "main",
+    "custom_liquid_TLKBFP"
   ]
 }
