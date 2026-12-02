@@ -1,0 +1,7 @@
+cart-you-may-also-like {
+  display: block;
+}
+
+cart-you-may-also-like[hidden] {
+  display: none;
+}
